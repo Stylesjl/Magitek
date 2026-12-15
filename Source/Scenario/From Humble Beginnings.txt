@@ -1,0 +1,149 @@
+[HEADER]
+Title=From Humble Beginnings
+Description=Originally raised in poverty you rose to become one of the largest producers of Wands and Spellbooks in Denlightia, gaining a modest fortune in the process and maintaining full and complete ownership of your own business. Upon the opening of trade with Earth you have set your sights on amassing vast wealth and maintaining control over your business while you do so. You have also vowed to never forget your humble origins and to support those that have not been as fortunate as you through philanthropy.\n\nDuring this scenario all industries and products except those related to Wands and Spellbooks will be disabled until your business is sufficiently profitable.
+
+Difficulty Rating=140%
+Reset All Settings=Yes
+Enable DLC=Subsidiary
+Enable DLC=Service
+Enable DLC=Digital
+Disable DLC=CityEcoSim
+Disable DLC=Banking
+MOD=Magitek
+
+[ENVIRONMENT]
+Number of Cities=4
+Your Start-up Capital=High
+Random Events=None
+Game Starting Year=1990
+Retail Store Type=Many
+Retail Store Floors=Multiple
+Technology Disruption=On
+Stock Market=Yes
+Alternative Stock Sim=Yes
+Boom-Bust Cycle Volatility=Moderate
+Macro Economy Realism=High
+Private Company=Yes
+Inflation=Inverse
+Inflation Strength=Normal
+
+[CITIES]
+City=San Francisco
+City=Tokyo
+City=Beijing
+
+City=Denlightinople
+Globe X=100
+Globe Y=80
+Population=800000
+Real Wage Rate=30
+
+[COMPETITORS]
+Number of Competitors=30
+Competitor Start-up Capital=Very High 
+AI Expansion Aggressiveness=High
+AI Pricing Aggressiveness=Moderate
+AI Expertise Level=Low
+AI Tech Head Start=None
+Show Competitor Trade Secrets=No
+AI Friendly Merger=Yes
+Competence of Local Competitors=Moderate
+
+[IMPORTS]
+Consumer Goods Seaports=1
+Industrial Goods Seaports=2
+Constant Import Supply=Yes
+Import Quality=Moderate
+
+[DIGITAL AGE DLC]
+Max E-Commerce Share=Very High
+
+[SERVICE INDUSTRY DLC]
+Import Product Variety=20
+Import Variety Increase=Yes
+Disable Knowledge Points for Import Company=Yes
+Disable Knowledge Points for Export Company=Yes
+
+[PLAYER EXPERTISE]
+Product Expertise=Wands and Spellbooks, 70
+
+[SPECIAL RULES]
+Unlimited Natural Resources=Yes
+Natural Resources Price Premium=Yes
+Anti-exploitation Game Rules=On
+
+[GOAL REWARD SETTINGS]
+Knowledge Points System = Yes
+Can Increase Expertise of Management Staff = Yes
+Initial Knowledge Points = 0
+AI Knowledge Point Interval=0
+
+[PRODUCTS]
+Add Seaport Product=Enchanted Timber
+Add Seaport Product=Enchanted Paper
+Add Seaport Product=Pure Etherium
+Add Seaport Product=Magic Crystals
+Add Seaport Product=Elfroot
+Add Seaport Product=Dragonblood
+Add Seaport Product=Dragonscales
+Add Seaport Product=Unicorn Horns
+Add Seaport Product=Phoenix Ashes
+Add Seaport Product=Phoenix Feathers
+
+[LOCKS]
+Firm, Logging Camp
+Firm, Mine
+Firm, Oil Well
+Firm, TV Station
+Firm, Newspaper Publisher
+Firm, Radio Station
+Firm, Apartment
+Firm, Commercial Building
+Firm, Logistics Company
+Firm, Shopping Mall
+Firm, Service Firm
+Firm, Internet Company
+Firm, Software Company
+Firm, Telecom
+Product=All
+
+[UNLOCKS]
+Product=Wands and Spellbooks
+Product=Magical Semi Products
+Product=Semi Products
+
+//-------------------------------------------------------------------//
+
+[MAIN GOAL]
+Goal Title=Fulfillment of your Life's Goals
+Goal Description=Your ambition is to amass a fortune of 10 billion dollars while giving an average of 10% of your earnings to philanthropy. If you choose to go public make sure you are always the majority shareholder!
+Goal Achieved Text=You have achieved all of your goals! Enjoy your retirement and the gratitude of the many people that you have given generously to over the years.
+Number of Game Years=50
+
+[MAIN GOAL VALUES]
+Player Wealth=10000
+Civic Donation as % of Lifetime Profit=10
+Ownership=51
+
+[MAIN GOAL REWARDS]
+Score change=500
+
+[SUBGOAL]
+Goal Title=The confidence to diversify
+Goal Description=Before branching out into other products and industries you should ensure that your business is profitable and still a private company. Only then will you have the confidence to branch out to new industries and IPO your corporation.
+Number of Game Years=50
+
+[SUBGOAL VALUES]
+Player Company Annual Profit=300
+Ownership=100
+
+[SUBGOAL REWARDS]
+Unlock Product=All
+Unlock Firm=All
+Knowledge Points=30
+
+//-------------------------------------------------------------------//
+
+[CHALLENGE GAME]
+Number of Game Years=50
+Ranking Method=Goal+Score

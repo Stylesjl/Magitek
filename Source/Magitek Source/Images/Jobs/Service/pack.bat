@@ -1,0 +1,1 @@
+..\..\..\libresxl *.PNG JOBS_SERVICE.RES

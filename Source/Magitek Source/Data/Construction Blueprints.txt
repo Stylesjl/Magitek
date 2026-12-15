@@ -1,0 +1,29 @@
+// The purpose of this file is to define the construction materials of buildings. 
+// 
+// Syntax:
+//
+// [Building name or <Building Code>]
+// <Construction material name or code as defined in Product_Types.DBF>=<required quantity>
+// (you may add multiple lines of construction materials)
+//
+// Example:
+//
+// [Department Store]
+// Steel, 200 
+// Timber, 150 
+// Glass, 200
+//
+// [APART1]
+// Steel, 800
+// Timber, 300 
+// Glass, 400
+
+[Department Store]
+Steel, 200 
+Timber, 150 
+Glass, 200
+
+[APART1]
+Steel, 800
+Timber, 300 
+Glass, 400

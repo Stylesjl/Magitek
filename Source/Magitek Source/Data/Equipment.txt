@@ -1,0 +1,8 @@
+// Format: 
+//
+// [FARM EQUIPMENT] 
+// <Product Code> - specify a product code defined in Product_Types.dbf 
+//
+
+[FARM EQUIPMENT]
+FARMEQ

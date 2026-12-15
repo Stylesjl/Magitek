@@ -1,0 +1,161 @@
+// Format: 
+// [<software code>] 
+// [<tech code]=<required tech level>, <weight>
+// <required tech level> means that the level of the tech must reach this level in order to create the software product.
+// <weight> indicates how important this tech is to the software product. The sum of <weight> for all techs for the software product must equal to 100.
+
+
+//--------------------------- SOFTWARE ---------------------------// 
+
+//-------------- OS --------------------//
+
+[OS_PC]
+OSPC_CORE=30,50
+OSPC_DISP=30,30
+OSPC_INPUT=30,20
+
+//----------- Office Software -----------//
+
+[SDB]
+SDB=20,70
+TOFFICE=10,30
+
+[SPRESENT]
+SPRESENT=20,70
+TOFFICE=10,30
+
+[SSPREAD]
+SSPREAD=20,70
+TOFFICE=10,30
+
+[SWORD]
+SWORD=20,70
+TOFFICE=10,30
+
+//------- Graphic Design Software ---------//
+
+[S3DMODEL]
+S3DMODEL=20,70
+3D_GFX=10,30
+
+[SANIMATE]
+SANIMATE=20,70
+3D_GFX=10,30
+
+[SCAD]
+SCAD=20,70
+3D_GFX=10,30
+
+[SILLUST]
+SILLUST=20,70
+2D_GFX=10,30
+
+[SPHOTO]
+SPHOTO=20,70
+2D_GFX=10,30
+
+//------- Computer Security ----------//
+
+[SAVIRUS]
+SAVIRUS=20,70
+TSECURITY=10,30
+
+[SINTSEC]
+SINTSEC=20,70
+TSECURITY=10,30
+
+[SENCRYPT]
+SENCRYPT=20,70
+TSECURITY=10,30
+
+//------- Utility Software ----------//
+
+[SBACKUP]
+SBACKUP=20,70
+TUTILITY=10,30
+
+[SFILECOM]
+SFILECOM=20,70
+TUTILITY=10,30
+
+[SDIAG]
+SDIAG=20,70
+TUTILITY=10,30
+
+[SMATH]
+TMATH=30,70
+TUTILITY=10,30
+
+//------- Audio Software ----------//
+
+[SMUSIC]
+SMUSIC=20,70
+TAUDIO=10,30
+
+[SSOUND]
+SSOUND=20,70
+TAUDIO=10,30
+
+//------- Video Software ----------//
+
+[SVIDEOE]
+SVIDEOE=20,70
+TVIDEO=10,30
+
+[SVIDEOP]
+SVIDEOP=20,70
+TVIDEO=10,30
+
+//------- Game Software ----------//
+[SSHOOT]
+S3DMODEL=15,20
+3D_GFX=15,25
+TSHOOT=30,55
+
+[SSTRAT]
+2D_GFX=10,15
+SMUSIC=5,10
+TSTRAT=30,75
+
+[SSIM]
+2D_GFX=10,25
+SMUSIC=5,15
+TSIM=30,60
+
+[SPUZ]
+SMUSIC=5,15
+2D_GFX=10,35
+TPUZ=30,50
+
+[SADVEN]
+SMUSIC=5,20
+2D_GFX=10,25
+TADVEN=30,55
+
+[SSPORT]
+S3DMODEL=10,20
+3D_GFX=10,20
+TSPORT=30,60
+
+[SROLE]
+SANIMATE=20,20
+2D_GFX=20,25
+TROLE=30,55
+
+[SRACE]
+TRACE=30,50
+S3DMODEL=10,25
+3D_GFX=10,25
+
+//------- Magical Software ----------//
+[SVERMAG]
+TCOMMAGIC=15,35
+TVERIFY=30,65
+
+[SMAGCAST]
+TCOMMAGIC=40,50
+TMAGCAST=30,50
+
+[SMAGCON]
+TCOMMAGIC=30,50
+TMAGCON=30,50

@@ -1,0 +1,4 @@
+Data\*.*
+Images\Products\PRODUCTS.RES
+Images\Products\Small\PRODUCTS.RES
+Images\JOBS\SERVICE\JOBS_SERVICE.RES

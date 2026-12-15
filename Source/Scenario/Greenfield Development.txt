@@ -1,0 +1,164 @@
+[HEADER]
+Title=Greenfield Development
+Description=Denlightian cities were built to the standards of pre-induistrial economies, hindering rapid economic development. To spur rapid growth the United Nations and many Denlightian nations have agreed to the joint construction of a brand new, modern city from this patch of former farm land. They have appointed you as the town's mayor for the next 30 years and given you full discretion in planning the city. Your aim is to expand the population to 1 million while maintaining a high quality of life in the process. Generous subsidies and specialists will be provided for the city budget, exports, training speed and logistics to help you achieve this goal.
+
+Difficulty Rating=110%
+Reset All Settings=Yes
+Enable DLC=Subsidiary
+Enable DLC=Service
+Enable DLC=Digital
+Enable DLC=CityEcoSim
+MOD=Magitek
+
+[ENVIRONMENT]
+Number of Cities=1
+Your Start-up Capital=High
+Random Events=Never
+Game Starting Year=1990
+Retail Store Type=Many
+Inflation=Inverse
+Inflation Strength=Normal
+Retail Store Floors=Multiple
+Technology Disruption=Yes
+Stock Market=Yes
+Alternative Stock Sim=Yes
+
+[COMPETITORS]
+Number of Competitors=30
+Competitor Start-up Capital=High
+AI Expansion Aggressiveness=Very High
+AI Pricing Aggressiveness=Moderate
+AI Expertise Level=Moderate
+Competence of Local Competitors=Moderate
+Show Competitor Trade Secrets=Yes
+
+[CITIES]
+City=New Denlightia
+Population=0
+Real Wage Rate=30
+Consumer Goods Seaports=1
+Industrial Goods Seaports=3
+
+[SPECIAL RULES]
+Unlimited Natural Resources=Yes
+Anti-exploitation Game Rules=Yes
+Training Effect Modifier=150
+
+[CITY ECONOMIC SIMULATION DLC]
+Developed City=No
+City Initial Cash Level=High
+City Setup Cost=10000
+Global Competitiveness Rating Increases=1
+Donations to Rival Political Parties=0
+
+[DIGITAL AGE DLC]
+Max E-Commerce Share=Very High
+Talent System=Full
+More Talents=500
+E-Commerce=Yes
+AI OS Companies Go IPO=Yes
+AI Telecom Companies Go IPO=Yes
+
+[SERVICE INDUSTRY DLC]
+Service Firms=Yes
+Apartment and Commercial Buildings Have Retail Space=Yes
+New Apartment and Commercial Buildings=Yes
+Shopping Mall=Yes
+Tendency of AI to Build Malls=Low
+Import Company=Yes
+Import Quality=Moderate
+Import Product Variety=30
+Import Variety Increase=Yes
+Disable Knowledge Points for Import Company=Yes
+Export Company=Yes
+Export Deal Duration=5
+Export Volume Modifier=200
+Limit for Export Companies per Company=3
+Disable Knowledge Points for Export Company=Yes
+Logistics Company=Yes
+Tendency of AI to Set Up Logistics Companies=Low
+Freight Cost Modifier=50
+
+[GOAL REWARD SETTINGS]
+Knowledge Points System=Yes
+Initial Knowledge Points=0
+
+[MAIN GOAL]
+Goal Title=City Development
+Goal Description=The New Denlightia project will be considered successful with a population of 1 million, a high quality of life for its residents.
+Number of Game Years=10
+Parent Goal=Small City Expansion
+
+[MAIN GOAL VALUES]
+City quality of life index=75, New Denlightia
+City population=1000000, New Denlightia
+
+[SUBGOAL]
+Goal Title=Small Town Expansion
+Goal Description=Grow New Denlightia to the size of a small town and provide a tolerable quality of life within 5 years to receive additional subsidies to the city budget.
+Number of Game Years=5
+
+[SUBGOAL VALUES]
+City population=100000, New Denlightia
+City quality of life index=40, New Denlightia
+
+[SUBGOAL REWARDS]
+Knowledge Points=30
+City Cash Change=150, New Denlightia
+
+[SUBGOAL]
+Goal Title=Corporate Performance
+Goal Description=Ensure that your corporation is also benefiting from the growth of New Denlightia and your shareholders will invest additional funds and specialists to fuel further corporate growth.
+Number of Game Years=30
+
+[SUBGOAL VALUES]
+Player Company Annual Revenue=500
+Player Company Annual Profit=100
+Player Company Net Worth=1500
+
+[SUBGOAL REWARDS]
+Knowledge Points=50
+Player expertise change=Research and Development, 50
+Player expertise change=Training, 50
+Corporate cash change=200
+
+[SUBGOAL]
+Goal Title=Elite Education
+Goal Description=A high quality educational system for New Denlightia will enable the city to become a beacon of learning and technological development for many decades to come. Additional subsidies and educated immigrants will flow to the city if you build and fund the necessary infrastructure.
+Number of Game Years=30
+
+[SUBGOAL VALUES]
+City population=250000, New Denlightia
+Education rating=90, New Denlightia
+
+[SUBGOAL REWARDS]
+Knowledge Points=50
+City Cash Change=300, New Denlightia
+
+[SUBGOAL]
+Goal Title=Large Town Expansion
+Goal Description=Grow New Denlightia to the size of a large town and provide a reasonable level of prosperity within 5 years to receive additional subsidies.
+Number of Game Years=5
+Parent Goal=Small Town Expansion
+
+[SUBGOAL VALUES]
+City population=250000, New Denlightia
+City quality of life index=50, New Denlightia
+
+[SUBGOAL REWARDS]
+Knowledge Points=30
+City Cash Change=250, New Denlightia
+
+[SUBGOAL]
+Goal Title=Small City Expansion
+Goal Description=Grow New Denlightia to the size of a small city and provide a higher level of prosperity within 10 years to receive additional subsidies.
+Number of Game Years=10
+Parent Goal=Large Town Expansion
+
+[SUBGOAL VALUES]
+City population=600000, New Denlightia
+City quality of life index=60, New Denlightia
+
+[SUBGOAL REWARDS]
+Knowledge Points=30
+City Cash Change=400, New Denlightia

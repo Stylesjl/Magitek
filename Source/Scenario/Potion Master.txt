@@ -1,0 +1,193 @@
+[HEADER]
+Title=Potion Master
+Description=A few months ago a portal from the world of Denlightia had been opened in the heart of the continental USA. The wizards and witches that emerged from that portal brought with them the knowledge to create powerful potions and elixirs capable of many amazing, unheard of effects in human beings. This has presented you with a new opportunity - to become the master of the production and distribution of potions and elixirs within the United States and perhaps the whole world!\n\nDuring this scenario all industries except those related to potions and food/beverages have been disabled.
+
+Enable DLC=Subsidiary
+Enable DLC=Service
+Enable DLC=Digital
+Disable DLC=CityEcoSim
+Disable DLC=Banking
+Difficulty Rating=90%
+Reset All Settings=Yes
+MOD=Magitek
+
+[ENVIRONMENT]
+Number of Cities=4
+Your Start-up Capital=High
+Random Events=None
+Game Starting Year=1990
+Retail Store Type=Many
+Retail Store Floors=Multiple
+Technology Disruption=On
+Stock Market=Yes
+Alternative Stock Sim=Yes
+Boom-Bust Cycle Volatility=Moderate
+Macro Economy Realism=High
+Inflation=Inverse
+Inflation Strength=Normal
+
+[CITIES]
+City=New York City
+City=Los Angeles
+City=Houston
+
+City=Denlightinople
+Globe X=100
+Globe Y=80
+Population=800000
+Real Wage Rate=30
+
+[COMPETITORS]
+Number of Competitors=30
+Competitor Start-up Capital=High 
+AI Expansion Aggressiveness=High
+AI Pricing Aggressiveness=Moderate 
+AI Expertise Level=Low
+AI Tech Head Start=None
+Show Competitor Trade Secrets=No
+AI Friendly Merger=Yes
+Competence of Local Competitors=Moderate
+
+[IMPORTS]
+Consumer Goods Seaports=1
+Industrial Goods Seaports=3
+Constant Import Supply=Yes
+Import Quality=Moderate
+
+[SERVICE INDUSTRY DLC]
+Import Product Variety=20
+Import Variety Increase=Yes
+Disable Knowledge Points for Import Company=Yes
+Disable Knowledge Points for Export Company=Yes
+
+[PLAYER EXPERTISE]
+Product Expertise=Potions and Elixirs, 70
+
+[SPECIAL RULES]
+Unlimited Natural Resources=Yes
+Natural Resources Price Premium=Yes
+Anti-exploitation Game Rules=On
+
+[GOAL REWARD SETTINGS]
+Knowledge Points System = Yes
+Can Increase Expertise of Management Staff = Yes
+Initial Knowledge Points = 0
+AI Knowledge Point Interval=0
+
+[PRODUCTS]
+Add Seaport Product=Liquefied Mana
+Add Seaport Product=Glass
+Add Seaport Product=Olive
+Add Seaport Product=Strawberry
+Add Seaport Product=Mana Mushrooms
+Add Seaport Product=Lemon
+Add Seaport Product=Grapes
+Add Seaport Product=Tomato
+Add Seaport Product=Sugar
+Add Seaport Product=Potato
+Add Seaport Product=Fairy Fruit
+Add Seaport Product=Spectral Sunflowers
+
+[LOCKS]
+Firm, TV Station
+Firm, Newspaper Publisher
+Firm, Radio Station
+Firm, Mansion
+Firm, Apartment
+Firm, Commercial Building
+Firm, Civic Building
+Firm, Sports Facilities
+Firm, Logistics Company
+Firm, Shopping Mall
+Firm, Service Firm
+Firm, Internet Company
+Firm, Software Company
+Firm, Telecom
+Product=All
+
+[UNLOCKS]
+Product=Alcohol
+Product=Beverage
+Product=Food
+Product=Snacks
+Product=Potions and Elixirs
+Product=Magical Food
+Product=Magical Semi Products
+Product=Semi Products
+
+//-------------------------------------------------------------------//
+
+[MAIN GOAL]
+Goal Title=Becoming the Potion Master
+Goal Description=You have been given a capable team of alchemists from Denlightia and chemists from Earth along with a large investment of funds from the biggest venture capitalists in both worlds. Use these advantages to become the largest producer of potions in both worlds.
+Goal Achieved Text=You have achieved mastery over the Potion and Elixir industry! For generations to come the people of Denlightia and Earth will recognize you and your company as the gold standard of potions and elixirs!
+Number of Game Years=30
+
+Goal Image=Potion Master.png
+
+[MAIN GOAL VALUES]
+Player Company Net Worth=3000
+Player Company Annual Revenue=1500
+Player Company Annual Profit=500
+
+[MAIN GOAL PRODUCTS]
+Potions and Elixirs
+
+[MAIN GOAL REWARDS]
+Score change=500
+
+//-------------------------------------------------------------------//
+
+[SUBGOAL]
+Goal Title=First Subsidy
+Goal Description=The US Federal Government considers it an economic priority to expand the potion industry, to improve the wellbeing of all US Citizens and is willing to offer a cash grant and skilled immigration incentives if you can demonstrate that your company is on the right track.
+Goal Achieved Text=Congratulations! You have met the US Federal Government criteria. A payment has been wired to your corporate account and the H-1B visas have been approved.
+
+Number of Game Years=10
+
+[SUBGOAL VALUES]
+Player Company Annual Revenue=200
+
+[SUBGOAL REWARDS] 
+Corporate Cash Change=100
+Knowledge Points=30
+
+//-------------------------------------------------------------------//
+
+[SUBGOAL]
+Goal Title=Second Subsidy
+Goal Description=The US Federal Government considers it an economic priority to expand the potion industry even further. Congress has passed a special act to provide even more funds and immigration incentives as long as you are able to keep a certain number of American citizens employed and are able to meet their revenue milestone.
+Goal Achieved Text=Congratulations! You have met the US Federal Government criteria again. Another payment has been wired to your corporate account and the additional H-1B visas have been approved.
+
+Number of Game Years=20
+
+[SUBGOAL VALUES]
+Player Company Annual Revenue=500
+Total Number of Employees=5000
+
+[SUBGOAL REWARDS] 
+Corporate Cash Change=200
+Knowledge Points=30
+
+//-------------------------------------------------------------------//
+
+[SUBGOAL]
+Goal Title=Third Subsidy
+Goal Description=The US Federal Government and the nations of Denlightia would like to offer a third subsidy to expand the potion industry even further.
+Goal Achieved Text=Congratulations! You have met the joint criteria of the US Government and Denlightia. Another payment has been wired to your corporate account and the additional H-1B visas have been approved.
+
+Number of Game Years=30
+
+[SUBGOAL VALUES]
+Player Company Annual Revenue=800
+Total Number of Employees=10000
+
+[SUBGOAL REWARDS] 
+Corporate Cash Change=300
+Knowledge Points=30
+
+//-------------------------------------------------------------------//
+
+[CHALLENGE GAME]
+Number of Game Years=30
+Ranking Method=Goal+Score

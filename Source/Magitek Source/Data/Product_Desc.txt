@@ -1,0 +1,1195 @@
+Adamantium
+Adamantium is a hard red, metallic substance that can be fashioned into various magical artefacts.
+~
+Blue Mana
+Blue Mana is a form of natural mana that appears as a gas that is commonly used to enchant fabrics and various solid objects.
+~
+Etherium
+Etherium is a multi-colored, metallic substance that can be fashioned into various magical artefacts.
+~
+Green Mana
+Green Mana is a form of natural mana that appears as a gas. When converted to liquid it may be consumed by humans in potions and beverages.
+~
+White Mana
+White Mana is a form of natural mana that appears as a gas. It is commo0nly used to enchant items made from trees or other similar organic substances. It is also frequently used to enchant magical cosmetics.
+~
+Mana Mushrooms
+Ordinary mushrooms infused with natural mana.
+~
+Fairy Fruit
+Various fruits infused with both mana and pollination by Fairies.
+~
+Spectral Sunflowers
+Sunflowers infused with natural mana that renders them translucent. With extra enchantments they can be used to make other objects invisible.
+~
+Elfroot
+This is a root commonly grown by elves and often used in potions.
+~
+Starberry
+Various berries infused with mana that creates a star shape in the berry.
+~
+Mystic Herbs
+Various herbs and spices infused with natural mana.
+~
+Phoenix Feathers
+Feathers of a Phoenix collected just before their death by self-immolation.
+~
+Phoenix Ashes
+Ashes of a Phoenix collected after their death and before they are reborn.
+~
+Dragonscales
+Dragons will typically have their scales harvested just before their adult years, when they grow too hard to be practical.
+~
+Dragonblood
+This is the blood of a Dragon, extracted from a dragon at all times in their lives except during their infancy. This can be used as a powerful cleaning agent or in some cases even drunk by humans.
+~
+Unicorn Horns
+Horns of a unicorn harvested in most cases after the unicorn is slaughtered for meat, although in some cases it may be removed when the unicorn is still alive.
+~
+Frozen Unicorn
+Unicorns were often raised for their meat along with their horns and wings. Their meat is considered a delicacy among the people of Denlightia, but with modern factory farming methods it has now become more widely available.
+~
+Unicorn Wings
+Wings of a Unicorn harvested during their adult years.
+~
+Adaman-Ether Alloy
+An alloy of Adamantium and Etherium used to create magical products that are heavy and strong.
+~
+Electro-Mana Car Body
+A car body created on the basis of Electro-mana theory, only available for research after the year 2005.
+~
+Electro-Mana Motor
+A motor engine for vehicles created on the basis of Electro-mana theory, only available for research after the year 2005.
+~
+Enchanted Cotton
+When Cotton is combined with Blue Mana it will enchant the cotton to help create various magical items. 
+~
+Enchanted Leather
+When Leather is combined with Blue Mana it will enchant the leather to help create magical clothing and other magic leather products.
+~
+Enchanted Linen
+When Linen is combined with Blue Mana it will enchant the linen to help create magical clothing.
+~
+Enchanted Paper
+When raw timber is combined with White Mana it can enchant the paper so that it is suitable for spell books.
+~
+Enchanted Polyester
+When Chemical Minerals, Oil and Blue Mana are combined it will create enchanted polyester. This is a new technology that requires research to turn into a suitable product.
+~
+Enchanted Rubber
+When Rubber is combined with Blue Mana it will enchant the rubber to help create magical clothing, footwear and magic based bicycles.
+~
+Enchanted Textiles
+When Textiles are combined with Blue Mana it will enchant the textiles to help create magical clothing.
+~
+Enchanted Timber
+When raw timber is combined with Blue Mana it can enchant the timber so that it suitable to create Magical Furniture and Wands.
+~
+Enchanted Wool
+When Wool is combined with Blue Mana it will enchant the wool to help create magical clothing.
+~
+Etherium Electronics
+Using advances in Electro-Mana theory, electronics can be created to allow enchanted objects to use more complicated spells. You need to research Etherium Steel before you can R&D this.
+~
+Etherium Steel
+This is a combination of Coal, Iron and Etherium to create a form of steel for various magic products including electronics.
+~
+Liquefied Mana
+This is Green Mana turned into a liquid suitable for human consumption. Used in potions and drinks.
+~
+Magic CPU-CCD
+Combines Etherium and Silicon to create a special device that can shapeshift into either a CPU or CCD, depending on the needs of the device. You need to research Etherium Electronics before you can R&D this.
+~
+Magic Crystals
+When Magic Glass is combined with additional mana it can be shaped into magical crystals with a variety of capabilities.
+~
+Magic Glass
+When glass feedstocks such as silica are combined with Blue mana during the production process it will create magical glass.
+~
+Magic Plastic
+When plastic feedstocks such as oil are combined with Blue mana during the production process it will create magical plastic. This is a new technology that requires research to turn into a suitable product.
+~
+Pure Etherium
+Etherium, when purified has been commonly used in Jewellery; however extreme purity is not generally required for steel or electronics.
+~
+Beer
+Beer is an alcoholic beverage produced by the brewing and fermentation of starches from cereal grain-most commonly malted barley.
+Liquor
+Liquor or distilled beverages are alcoholic drinks produced by the distillation of grains, fruits, vegetables, or sugar that have already gone through alcoholic fermentation.
+~
+Electro-Mana Car
+A car designed on the basis of Electro-Mana theory, which allows the vehicle to be much lighter and to run without the need for fossil fuels; renders conventional cars obsolete, only available for research after the year 2005.
+~
+Electro-Mana Van
+A van designed on the basis of Electro-Mana theory, which allows the vehicle to be much lighter and to run without the need for fossil fuels; renders conventional vans obsolete, only available for research after the year 2010.
+~
+EM Motorcycle
+A motorcycle designed on the basis of Electro-Mana theory, similar to an electric motorcycle in terms of functionality; renders conventional motorcycles obsolete, only available for research after the year 2005.
+~
+EM Pickup Truck
+A pickup truck designed on the basis of Electro-Mana theory, which allows the vehicle to be much lighter and to run without the need for fossil fuels; renders conventional vans obsolete, only available for research after the year 2010.
+~
+Pickup Truck
+A pickup truck is a light or medium duty truck that has an enclosed cabin, and a back end made up of a cargo bed that is enclosed by three low walls with no roof.
+~
+Van
+A van is a type of road vehicle used for transporting goods or people. What constitutes the exact definition of a van varies by country; the type depicted in this mod is closer to that of a Light Commercial Vehicle.
+~
+Deodorant
+This is a substance applied to the body to prevent or mask body odor caused by bacterial breakdown of perspiration.
+~
+Toilet Paper
+This is a form of tissue paper used for bathroom hygiene.
+~
+Electric Toothbrush
+This is a toothbrush that uses an electrical motor to move the bristles that clean teeth.
+~
+Magic Toothbrush
+This is an enchanted toothbrush that will clean the user’s teeth automatically and more efficiently than an Electric Toothbrush, rendering the former obsolete; can only be researched after the year 1995.
+~
+Sunscreen
+Sunscreen is a photoprotective topical product for the skin that helps protect against sunburn and prevent skin cancer.
+~
+Anti-Curse Robes
+These robes block all but the most powerful magical curses.
+~
+Baseball Cap
+A baseball cap is a type of soft hat with a rounded crown and a stiff bill projecting in front.
+~
+Dexterity Gloves
+These gloves make the wearer much more dexterous and precise with their hands.
+~
+Dragonscale Vest
+This relatively hard vest is commonly is commonly used to protect against attacks from bullets, knifes and physical magic curses. This can only be researched after the year 2000.
+~
+Homeostasis Jacket
+An enchanted jacket that automatically adjusts the temperature of the wearer to a fixed level no matter what the outside temperature is. This needs R&D to unlock and it makes Leather Jackets obsolete.
+~
+Invisibility Cloak
+This cloak makes the wearer invisible or translucent, depending on the quality.
+~
+Magic Baseball Cap
+This enchanted baseball cap gives extra protection from the sun or from other hazards to the head. This needs R&D to unlock and it renders Baseball Caps obsolete.
+~
+Pattern Shift Sweater
+An enchanted sweater that shifts patterns and can display images based on the wearer’s mood or thoughts.
+~
+Scarf
+A scarf is a long piece of fabric that is worn on or around the neck, shoulders, or head. A scarf is used for warmth, sun protection, cleanliness, fashion, religious reasons, or to show support for a sports club or team.
+~
+T-Shirt
+A T-shirt is a style of fabric shirt named after the T shape of its body and sleeves.
+~
+Tunic of Vitality
+Wearing this tunic significantly improves the health and mood of the wearer.
+~
+Water Repellent Jeans
+This is a pair of enchanted jeans that will repel water and other fluids, enabling a person to swim in them comfortably and with no need to dry them after wards. This can only be invented after the year 2000 and it makes Jeans obsolete.
+~
+Wisdom Witch's Hat
+This hat significantly increases the intelligence and cognitive capabilities of the wearer.
+~
+Fairy Fruit Perfume
+Fairy Fruit Perfume is perfume made in part from ground up fairy fruit. This needs R&D to be produced and it renders Perfume obsolete.
+~
+Hardening Nail Polish
+This is Nail Polish that uses ground up Dragon Scales combined with various chemicals to create hard finger/toe nails.
+~
+Hair Shape Cream
+When various chemicals are combined with ground up Elfroot it will create a cream that can fix hair in a certain shape for a long period of time.
+~
+Hair Growth Gel
+When various chemicals are combined with Phoenix Ashes and Mana Mushrooms it will create a cream that can grow a full head of hair within only a few days, depending on the amount applied, the effects however are temporary unless reapplied every few days for several months.
+~
+Nail Polish
+Nail polish is a lacquer that can be applied to the human fingernail or toenails to decorate and protect the nail plates.
+~
+Magic Hair Color
+This magical hair coloring substance will allow a user to change the color of their hair at will. It is made from ground up Unicorn Horns and Enchanted Dyestuff. Can only be researched after the year 2000 and it makes normal Hair Color obsolete.
+~
+Multi-Color Lipstick
+Magic lipstick, made from Enchanted Dyestuff, Wheat Germ Oil and ground up Unicorn Wings will allow the wearer to change the colors of their lips at will. Can only be researched after the year 1995 and it makes normal Lipstick obsolete.
+~
+Magic Shampoo
+This enchanted soap uses a combination of Various Chemicals and Starberries to create a powerful cleaning effect on human hair and functions as both shampoo and conditioner. This needs R&D to be produced and it renders Shampoo obsolete.
+~
+Magic Soap
+This enchanted soap uses a combination of Citric Acid and Starberries to create a powerful cleaning effect on the human body. Ground up Fairy Fruit is used to give it a pleasant smell. This needs R&D to be produced and it renders Soap obsolete.
+~
+Mascara
+Mascara is a cosmetic commonly used to enhance the upper and lower eyelashes. It is used to darken, thicken, lengthen, and/or define the eyelashes.
+~
+Protective Mascara
+Spellbound Mascara applies mascara to the eyelashes without the need for a mascara wand; it also protects the wearer from pollutants entering their eyes and eyelashes. Can only be researched after the year 2000 and it makes normal Mascara obsolete.
+~
+Spectral Eye Shadow
+This enchanted Eye Shadow can change its appearance or even become invisible as required by its wearer. Can only be researched after the year 1995 and it makes normal Eye Shadow obsolete.
+~
+Decongestant Spray
+Nasal sprays are used to relieve nasal congestion, often caused by sickness, made partially obsolete by the Cure-All Potion.
+~
+Vitamins
+Vitamins are organic molecules that are essential to an organism in small quantities for proper metabolic function. This product contains pills that have various vitamins in them. Demand for this product is decreased slightly by the invention of the Cure-All Elixir.
+~
+Air Purifier
+An air purifier or air cleaner is a device which removes contaminants from the air in a room to improve indoor air quality.
+~
+Dryer
+This is a machine for drying clothing.
+~
+EM Home Battery
+A large home battery created using Electro-Mana theory that can store grid power and later discharge it, which is useful for power cuts or intermittent power sources (such as solar panels). This can only be unlocked after the year 2010.
+~
+Electro-Mana Drone
+This is a magic drone that propels and powers itself via an Electro-Mana battery, only available after the year 2010.
+~
+EM Home Generator
+This is an Electro-Mana home power generator using ambient mana to generate electrical power to an extent that a home may become independent of the power grid. This can only be unlocked by R&D after EM Home Battery has been unlocked.
+~
+Headphones
+Headphones are a pair of small loudspeaker drivers worn on or around the head over a user's ears.
+~
+Levitating Headphones
+These are wireless, levitating headphones that magically morph to match the user’s head. Can only be invented after the year 2000 and will make normal headphones obsolete.
+~
+Magic Camcorder
+This is a magical Camcorder device capable of taking videos and pictures with the device having a number of different features such as being able to levitate, changing the lens size and being able to filter out unwanted noise in real time. This needs Camcorders to be researched beforehand (and renders it obsolete).
+~
+Magic Climate Control
+This is a magical device that purifies the air with a high degree of precision as well as controlling the temperature and moisture of the room, only available after the year 2000. This device will make both the Air Conditioner and Air Purifier obsolete.
+~
+Magic Desktop Comp
+This is a desktop computer that relies on magical electronics that vastly expand the capabilities of the machine beyond normal desktop computers; this will make standard Desktop Computers obsolete; can use an operating system; can only be invented after the year 2000.
+~
+Magic Digital Camera
+This is a magical digital camera capable of taking pictures and with the ability to enlarge or shrink the lens on the fly to create the perfect shot. The camera can also levitate and teleport for perfect moving or aerial shots. This needs Compact Cameras to be researched beforehand (and renders both Cameras and Compact Cameras obsolete). This product is a complete replacement of the Digital Camera.
+~
+Magic Hi-fi System
+A smaller, lightweight and more compact Hi-Fi loudspeaker system with superior audio fidelity to the standard Hi-Fi System; renders the Hi-Fi System obsolete and this needs R&D to unlock.
+~
+Magic Notebook-Tablet
+This is a combination of a Notebook and Tablet computer, using magical electronics and other materials it can morph its form into either a Notebook or Tablet depending on its user’s requirements. This is a full replacement of the Tablet Computer and it can only be researched after the year 2000 (need to invent Notebook Computers first); can use an operating system.
+~
+Magic Omni-Printer
+This magical printer is capable of printing for both standard 2D printing jobs as well as 3D printing of objects. It is only able to be invented after the year 2015 and due to its expense and lack of specialisation it only renders Printers partially obsolete, decreasing demand for normal printers by 50%.
+~
+Magic Safe
+A nearly impregnable home safe for keeping valuables locked up. Anyone who attempts to steal from it will have a temporary magic curse placed on them that makes police identification much easier. This product requires R&D to unlock and it renders the Safe obsolete.
+~
+Magic Smart Fridge
+This Refrigerator and Freezer unit uses a combination of digital technology and magic enchantments to intelligently set the temperature of each individual item to the right level. It will also connect to the internet and place orders for new deliveries of groceries when the supplies run low. This can only be invented after 2010 and it will render the Refrigerator obsolete.
+~
+Magic Smart Phone
+A Magical Smartphone capable of casting spells with the push of a button or a suitable app; can use an operating system. This item requires Camera Phones to be researched beforehand, only available after the year 2005. This is a complete replacement of the Smart Phone. Both the Portable Media Player and the Camera Phone are made obsolete by this product.
+~
+Magic Smart Speaker
+A Magic Smart Speaker is a computer embedded inside of an audio speaker and microphone tower that can follow the verbal commands of its user and cast spells for them, only available after the year 2010 and it also requires the Magic Smart Phone technology.
+~
+Magic Television
+A magical television is capable of creating more immersive watching experiences, needs R&D to unlock; makes Televisions obsolete.
+~
+Magic VR Helmet
+A Magical VR Headset that allows a full sensory experience; can use an operating system. This needs Magic Smartphones to be researched beforehand. This item replaces the HUD Glasses.
+~
+Magic Wash-Dryer
+This magic device combines both a Washing and Drying Machine in the same unit, rendering both machines obsolete. This can only be invented after the year 1995.
+~
+USB Flash Drive
+A flash drive is a data storage device that includes flash memory with an integrated USB interface. A typical USB drive is removable, rewritable, and smaller than an optical disc.
+~
+Safe
+A safe is a secure lockable enclosure used for securing valuable objects against theft or fire.
+~
+Solar Panel
+This is a power generator that converts visible light to electricity via Photovoltaic Solar Cells. This technology will become partially obsolete with the invention of the EM Home Generator.
+~
+Instant Coffee
+This is a glass jar of coffee sold in Supermarkets and Convenience Stores.
+~
+Lemonade
+Lemonade is a sweetened lemon-flavored drink.
+~
+Coconut Cake
+Cake made from Flour and Coconut.
+~
+Fairy Fruit Cake
+Cake made from Flour and Fairy Fruit.
+~
+Starberry Cake
+Cake made from Flour and Starberries.
+~
+Elfroot Coffee
+Coffee made with Elfroot ingredients.
+~
+Hot Chocolate
+Hot chocolate, is a heated drink consisting of shaved or melted chocolate or cocoa powder, heated milk or water, and usually a sweetener.
+~
+Phoenix Star Brew
+Coffee made with Starberries and Phoenix Ash as ingredients.
+~
+Mashed Potatoes
+Traditional Denlightian Mashed Potatoes consists of a recipe of Potatoes, Milk and Elfroot Spices; commonly served as an appetiser or side dish at various restaurants.
+~
+Denlightian Omelette
+A traditional Denlightian Omelette consists of Eggs along with Mana Mushrooms and Cheese; commonly served as a main course in restaurants.
+~
+Dessert Platter
+A traditional Denlightian dessert consists of Starberries, Fairy Fruit and Cheese.
+~
+Mystic Chicken Soup
+A traditional Denlightian Chicken Soup consists of Chicken, Liquefied Mana and Mystic Herbs. Amongst the poorer farmers and workers of Denlightian society water is commonly used instead of Liquefied Mana. This is usually served as a main course in restaurants.
+~
+Spiced Bread Sticks
+These Breadsticks are seasoned with Mystic Herbs and a small amount of Phoenix Ashes; commonly served as an appetiser at various restaurants.
+~
+Unicorn Pie
+This traditional pie consists of pastry and Unicorn meat, traditionally eaten among the middle class farmers of Denlightia and served as a main course in restaurants.
+~
+Hot Dog
+This is a frankfurter sausage in a bread bun.
+~
+Unicorn Burger
+This is a hamburger that uses the meat of a unicorn as the patty.
+~
+Milkshake
+A milkshake is a sweet beverage made by blending milk, ice cream, and flavourings or sweeteners into a thick, sweet, cold mixture.
+~
+Coconut Cooking Oil
+A bottle of Coconut Oil for the purpose of cooking.
+~
+Cheese
+Cheese is a dairy product produced in a range of flavours, textures, and forms by coagulation of the milk protein casein.
+~
+Frozen French Fries
+This is a product consisting of potatoes cooked in batter and frozen.
+~
+Hot Dog Buns
+Hot Dog buns are bread specifically shaped to fit frankfurter sausages.
+~
+Frankfurters
+Outside Germany, "frankfurter" is a common designation for boiled sausages, such as North American hot dog sausages, which are called Wiener Würstchen ('Vienna sausages') in Germany.
+~
+Olive Oil
+Olive oil is a liquid fat obtained by pressing whole olives, the fruit of Olea europaea, a traditional tree crop of the Mediterranean Basin, and extracting the oil. It is commonly used in cooking for frying foods or as a salad dressing.
+~
+Disappearing Cereal
+This is cereal that can turn translucent or even entirely invisible (and back again), often marketed to children, this needs R&D to unlock.
+~
+Dragonblood Wine
+Wine composed partially of Dragonblood for a very strong flavour, this needs R&D to unlock.
+~
+Elfroot Spices
+This is a jar containing various ground-up Elfroot spices.
+~
+Fairy Fruit Bread
+Bread made from fairy fruit.
+~
+Fairy Fruit Snacks
+Various fairy fruits and other fruits combined to create snacks of different flavors.
+~
+Flavored Mana
+This is a can of Liquefied Green Mana that has been sweetened with sugar, this needs R&D to unlock.
+~
+Mana Mushroom Soup
+Soup composed entirely of Mana Mushrooms.
+~
+Phoenix Protein Shake
+This is a Protein Shake with the muscle building and healing properties of Phoenix Ashes, this needs R&D to unlock.
+~
+Starberry Pie
+This is a pie consisting of sweet starberries.
+~
+Lamb Pizza
+This is a pizza with lamb meat toppings.
+~
+Mushroom Herb Pizza
+This is a pizza with Mystical Herb and Mana Mushroom toppings.
+~
+High Heels
+This is a type of shoe with an upward-angled sole, often worn by women in professional settings.
+~
+Homeostasis Socks
+An enchanted pair of socks that automatically adjusts the temperature of the wearer to a fixed level no matter what the outside temperature is. This can only be researched after 1995 and it renders Socks obsolete.
+~
+Magic Marathon Shoes
+These Magic Marathon Shoes give the wearer the ability to run very long marathons without stopping to rest, however the longer the marathon, the more time that must be spent resting afterwards. This can only be researched after the year 2000 and it makes Sports Shoes obsolete.
+~
+Protection Boots
+These are enchanted boots that provide protection against various hazards, including magical curses, chemicals, radiation and blunt force.
+~
+Self-Lacing Shoes
+These enchanted shoes will automatically tie the laces of the shoe after the wearer places their foot inside of it. These shoes are also considered to be extremely quiet and reduce the noise of the footsteps made by its wearer as well. This needs R&D to unlock and it makes Shoes obsolete.
+~
+Shape Shifting Heels
+These heels will adjust their size and shape to fit the wearer more comfortably. This can only be researched after the year 1995.
+~
+Sand Repel. Sandals
+Sandals that automatically repel sand and other debris typically found on beaches or even just dirty house floors. This needs R&D to unlock and it will make Sandals obsolete.
+~
+Tranquillity Slippers
+These enchanted slippers have a calming effect on the wearer, helping them to sleep and remain relaxed when awake.
+~
+Work Boots
+Sturdy boots intended to be used in workplace environments.
+~
+Crystal Ball
+This is an enchanted glass ball that provides limited insight into the future to those who use it.
+~
+Digital Crystal Ball
+This is an enchanted glass ball fitted with electronics that enables limited, but more detailed insight into the future. This can only be researched after the year 2000 and this makes the traditional Crystal Ball obsolete.
+~
+Drawer
+A drawer is a box-shaped container inside a piece of furniture that can be pulled out horizontally to access its contents.
+~
+Dream-Love Bed
+A Dream/Love Bed is an enchanted bed that enhances love between those who sleep in it and provides more pleasant dreams, needs R&D to unlock and renders the Bed obsolete.
+~
+Levitating Table
+This is an enchanted table that levitates above the ground and can be easily moved around without the need for table legs; can only be researched after the year 1995 and this makes the Table obsolete.
+~
+Magic Digital Chest
+This is a storage container with enchantments that both drastically increase the storage volume and at the same time allow the item that the user wants to be retrieved automatically when it is opened. This item can only be unlocked after the year 2000 and needs Magic Storage Chest to be already researched.
+~
+Magic Lawn Ornament
+This is a plastic lawn ornament that will move around and greet guests and residents of a house or business, needs R&D to unlock.
+~
+Magic Mirror
+This is an enchanted mirror that reflects the user in a variety of different hypothetical appearances (such as wearing different clothes).
+~
+Magic Picture Frame
+A picture frame that allows any photographs placed in it to be animated, needs R&D to unlock.
+~
+Magic Restful Sofa
+This magical sofa has been enchanted with spells that magically increase the relaxation level of the people sitting or sleeping in it, leaving them highly refreshed. It is also lighter than the standard sofa. This is only available for invention after 2000 and it makes Sofas obsolete.
+~
+Magic Storage Chest
+This is a storage container with enchantments that drastically increase the storage volume, needs R&D to unlock.
+~
+Pattern Changing Rugs
+These are enchanted rugs that constantly change their patterns.
+~
+Shape Adjusting Chair
+An enchanted chair that adjusts itself to the shape of the person sitting on it and ‘Remembers’ the preferred shape, can only be researched after the year 1995 and this makes the Chair obsolete.
+~
+Table
+A piece of furniture consisting of a flat surface held up by legs.
+~
+Dragonblood Cleaner
+This cleaner uses Dragon Blood, which makes for a far more potent cleaning agent. Detergent and Toilet Cleaner are made obsolete by this powerful new cleaning agent. This product needs R&D to invent.
+~
+Magic Broom
+A broom made from Phoenix Feathers that will sweep and clean for you.
+~
+Uni Washing Powder
+This new washing powder is made from ground up unicorn horns. Traditional washing powder is made obsolete by this new product. This product needs R&D to invent.
+~
+Unicorn Wing Duster
+This is a cleaning duster made from Unicorn Wings.
+~
+Air Purifier Ring
+The air will be purified of toxins in the same room as the wearer of this ring. In outdoor locations this only extends to a small bubble around the wearer.
+~
+Anti-Curse Necklace
+This necklace defends the wearer against all but the most powerful curses.
+~
+Empathy Rings
+These rings only work in pairs, when worn they allow the wearers to know the other’s mood and emotional state even across vast distances.
+~
+Digital Watch
+A digital watch displays the time digitally (i.e. in numerals or other symbols).
+~
+Gold Watch
+A wristwatch made from gold.
+~
+Magic Smart Watch
+A Magic Smart Watch is a portable wearable enchanted computer device in the form of a wristwatch. It can be used via a touchscreen as well as verbal commands. Many of its core functions are reliant on Magic Smart Phone applications and therefore it requires this to be researched beforehand. This is a complete replacement of the Smart Watch.
+~
+Polyglot Ring
+This ring allows the wearer to communicate in any known or even many unknown human languages, frequently used by both the inhabitants of Denlightia and the Earth to allow easy communication with one another.
+~
+Pure Etherium Ring
+This ring is made from Pure Etherium, which looks pretty but has no actual magical effects.
+~
+Pyrokinesis Ring
+This ring allows the wearer to create fire from it; useful for lighting cigarettes and ovens, bad idea to use it to keep warm.
+~
+Shapeshifting Watch
+This digital watch uses enchantments to allow the wearer to change their appearance temporarily. This can only be researched after the year 2000.
+~
+Telepathy Tiara
+This is a golden tiara with a magical crystal inside of it. This luxury piece of jewellery grants telepathy with anyone else who wears this tiara.
+~
+Time Dilation Watch
+This digital watch uses enchantments and modern digital magical technology to create a time dilation bubble around the user, which is useful if they want more time to do something or want to have a faster reaction time. This can only be researched after the year 2005.
+~
+Water Purifier Ring
+This ring allows the wearer to purify any source of water they place the ring into.
+~
+Grav Reduction Belt
+This Leather product is a belt that reduces the pull of gravity on the wearer, allowing them to feel much lighter. This can only be researched after the year 1995 and it renders Leather Belts obsolete.
+~
+Magic Briefcase
+A briefcase that levitates and follows the person carrying it, it also has vastly increased storage capacity. This can only be researched after the year 1995 and it renders the Leather Briefcase obsolete.
+~
+Leather Phone Case
+This is a leather case that is designed to hold mobile phones (including smart phones).
+~
+Beauty Potion
+This potion temporarily increases the physical attractiveness and appearance of its drinker.
+~
+Cognition Elixir
+This potion temporarily boosts both the Memory and Intelligence of the drinker beyond the levels that can be obtained by the standard Intelligence and Memory Potions. This Elixir can only be unlocked after the year 2010 and it renders both the Intelligence and Memory Potions obsolete for selling directly to the consumer, instead both potions are combined to create this elixir.
+~
+Cure-All Elixir
+The Cure-All Elixir is an expensive, highly advanced potion capable of curing all known diseases. This potion will decrease the demand for various non-magical drugs by 50%. This Elixir can only be unlocked after the year 2005. It will also make Health Potions obsolete and reduce the demand for all drugs by 50%. This Elixir requires Health Potions and Luck Potions to be combined.
+~
+Dream Potion
+This potion temporarily increases induces more pleasant dreams in the drinker during sleep. It may also boost the imagination or creativity of the drinker even when they are awake, making this popular among artists, musicians, etc.
+~
+Eternal Youth Elixir
+The Eternal Youth Elixir is an expensive, highly advanced potion capable of stopping all aging (and reversing aging to the point of being a young adult) as long as it is regularly consumed. This potion has no effect on children. This Elixir can only be unlocked after the year 2005. It also reduces the demand for Beauty Potions by 50%. This Elixir requires Beauty Potions and Dream Potions to be combined.
+~
+Health Potion
+This potion temporarily boosts the health of the user such as healing wounds faster or giving partial protection against many diseases.
+~
+Intelligence Potion
+This potion temporarily boosts the intelligence of the drinker, commonly used before exams by school students and by scientists and IT workers, this Elixir can only be unlocked after the year 1995.
+~
+Invisibility Potion
+This potion temporarily renders the drinker invisible.
+~
+Levitation Potion
+This potion temporarily grants the drinker the ability to levitate off the ground for short distances. It is commonly recommended to be careful using this potion as while its effects gradually wear off, unwary users can still get stuck in locations they cannot easily climb down from.
+~
+Luck Potion
+This potion temporarily increases the good luck of the drinker, allowing events that bring good fortune (as long as they are reasonably possible and don’t cause bad luck to others) to happen more often. Commonly used by those in high-risk occupations.
+~
+Memory Potion
+This potion temporarily boosts the memorisation abilities of the drinker, needs R&D to unlock.
+~
+Omnipotion
+A very expensive luxury potion that contains a combination of all of the other potion powers, this potion requires extensive R&D to unlock. This potion can only be unlocked after the year 2025.
+~
+Sense Booster Potion
+This potion temporarily boosts the sensitivity of the drinker’s senses such as sight, hearing and touch depending on the exact mix, needs R&D to unlock.
+~
+Size-Changing Potion
+This potion temporarily changes the size of the drinker to be larger or smaller, depending on the exact mix, needs R&D to unlock.
+~
+Superhuman Elixir
+The Superhuman Elixir is an expensive, highly advanced potion capable of granting superhuman powers to its user as long as it is regularly consumed. This Elixir can only be unlocked after the year 2015. It also renders the Levitation Potion, Strength Potion and Sense Booster Potion obsolete for sale to consumers; however all of these potions are combined to create this potion so production of these potions is still required.
+~
+Strength Potion
+This potion temporarily increases the physical strength of its drinker. Slightly different mixtures can determine which parts of the body become stronger.
+~
+Teleportation Potion
+This potion temporarily grants the drinker the ability to teleport short or medium distances. It is commonly recommended that the teleport location be verified using a wand in advance to prevent accidents, needs R&D to unlock.
+~
+Children's Potion Kit
+A child’s potion making kit with some liquefied mana to go with it (other ingredients sold separately), needs R&D to unlock.
+~
+Children's Spellbook
+A child’s first spell book, with basic, fun spells to play with.
+~
+Children's Wand
+An enchanted plastic wand created for use by children to cast simple spells, needs R&D to unlock.
+~
+Enchanted Stuffed Toy
+This is a stuffed toy that has been enchanted to make it capable moving and talking, can only be researched after the year 2000 and this will render the Stuff Toy obsolete.
+~
+Levitating Toy Blocks
+Plastic Toy Blocks that have been enchanted so that they can levitate and be moved about by hand gestures, needs R&D to unlock.
+~
+Magic Board Game
+Immersive and Interactive Board Games using magic have long been a part of Denlightian culture, these mass produced board games incorporate both elements of traditional Denlightian games as well as Earth board games.
+~
+Magic Game Console
+This is a gaming console that uses magic to create a much more interactive experience. Can only be researched after 2005 and this will render the Video Game Console obsolete.
+~
+Magic Game Console
+This is a portable version of a gaming console that can be handheld. It uses magical technology to create a more immersive sensory experience for the game player. This can only be invented after the year 2005 and it renders the Handheld Gaming Console obsolete.
+~
+Magic Toy Soldiers
+Rubber toy soldiers enchanted so that they move around and interact with one another, such as setting themselves up in battle formations. These have long been used as children’s toys and by adults alike in Denlightia.
+~
+Bicycle
+A bicycle is a human-powered, pedal-driven, single-track vehicle, with two wheels attached to a frame, one behind the other.
+~
+Digital Flying Broom
+An updated version of the Flying Broomstick, this enchanted, flying steel broom stick has built in navigational capabilities and automatic obstacle avoidance that make it more agile and safer than the Flying Broomstick, can only be researched after the year 2000 and this makes the Flying Broomstick obsolete.
+~
+Flying Ball
+This is an enchanted ball that will fly around during a sports match, often used in sports matches where the players can fly.
+~
+Flying Broomstick
+In the world of Denlightia, flying broomsticks were often used as a personal transport option especially among the poor and middle class. However on Earth the flying broomstick was proven to be extremely impractical compared to motorised transport as well as legal restrictions on flight. However the flying broomstick lives on in a variety of sports that are popular in Denlightia.
+~
+Weightless Backpack
+This enchanted backpack has levitation and storage expansion magic applied to it, enabling the backpack to be practically weightless and to have a far greater storage capacity. R&D is required to produce this invention and it renders backpacks obsolete.
+~
+Invisible Ball
+A semi-sentient enchanted ball that randomly turns invisible or translucent to confuse and challenge ball game players, needs R&D to unlock.
+~
+Levitating Glowsticks
+Glow sticks that levitate in the air, quite useful for flying sports matches at night time (so that the players know not to cross certain boundaries), needs R&D to unlock.
+~
+Magic Sports Visor
+A sports visor that uses enchantments and digital technology to give statistics on players, their locations or other data that may be allowed depending on the match rules. It is also used by the referees to provide instant playback, can only be researched after the year 2010.
+~
+Electro-Mana Bicycle
+A pedal assisted bicycle that uses an Electro-Mana battery and motor to propel the rider, can only be researched after the year 2005.
+~
+Nicotine Patch
+A nicotine patch is a transdermal patch that releases nicotine into the body through the skin. It is used in nicotine replacement therapy (NRT), a process for smoking cessation.
+~
+Dragonscale Pipe
+This is a tobacco pipe from dragon scales and enchanted timber, which allows clouds of smoke to form intricate patterns.
+~
+E-Cigarette
+An electronic cigarette is a device that simulates tobacco smoking. It consists of an atomizer, a power source such as a battery, and a container such as a cartridge or tank. Instead of smoke, the user inhales vapor. As such, using an e-cigarette is often called "vaping". This can only be researched after the year 2005.
+~
+Phoenix Core Wand
+A wand made from enchanted timber and Phoenix Feathers. This is a cheap wand for those who do not use magic often or cannot afford a better wand.
+~
+Elfroot-Ash Wand
+A wand made from enchanted timber and the powdered form of Elfroot mixed with Phoenix Ashes, slightly more expensive than a Phoenix Core Wand.
+~
+Unicorn Powder Wand
+An expensive wand made from enchanted timber and the powdered form of unicorn horns.
+~
+Dragonscale Core Wand
+A very expensive, luxury wand made from enchanted timber and the powdered form of Dragonscales and Dragonblood.
+~
+Magic Staff
+This is a very large and expensive staff used by senior wizards and witches both to cast powerful magic and as a sign of authority and wisdom.
+~
+Digital Wand
+A magic wand that uses advanced digital technology to help the user cast spells; is made obsolete by AI Assisted Wands. Digital Wands slowly render all traditional, timber based wands obsolete; can only be researched after the year 2000.
+~
+AI Assisted Wand
+This is a magic wand that uses advanced Large Language Model Artificial Intelligence technology to help the user cast spells; can only be researched after the year 2020.
+~
+Basic Spellbook
+This is a book consisting of spells for new users of magic or experienced people who just need a quick reference.
+~
+Advanced Spellbook
+A book consisting of spells for advanced magic users.
+~
+Book of New Spells
+With the usage of new computer software and other digital technology it only became a matter of time before a wide range of new spells become known. This spell book composes them all in a single book for easy access. This can only be researched after 1995 and it takes a very long time to finish the R&D process.
+~
+Adventure Game
+Computer games themed around the Adventure genre.
+~
+Mathematics Software
+Computer software created for the purpose of allowing advanced mathematical operations such as managing very large numbers, statistical processing, solvers, proof assistance, etc.
+~
+Puzzle Game
+Computer games themed around the Puzzle genre.
+~
+Racing Game
+Computer games themed around the Racing genre.
+~
+Roleplaying Game
+Computer games themed around the Roleplaying genre.
+~
+Shooter Game
+Computer games themed around the Shooter genre.
+~
+Simulation Game
+Computer games themed around the Simulation genre.
+~
+Spell Maker
+This is Computer Software that helps craft new magic spells or combines existing ones in a sequence.
+~
+Spell Verifier
+This is Computer Software that helps to verify the veracity and effects of a magical spell.
+~
+Spellcaster Software
+This is Computer Software that automates the casting of magic spells.
+~
+Strategy Game
+Computer games themed around the Strategy genre.
+~
+Sports Game
+Computer games themed around the Sports genre.
+~
+Car
+A car is a motor vehicle with four wheels, designed for transporting passengers along roads and highways.
+~
+Motorcycle
+A motorcycle is a two-wheeled motor vehicle, built for speed, agility, and efficient personal transportation.
+~
+Wine
+Wine is an alcoholic beverage made from fermented grapes or other fruits.
+~
+Blazer
+A blazer is a tailored jacket, often worn as part of semi-formal or business attire.
+~
+Leather Jacket
+A leather jacket is a durable outer garment made from tanned animal hide.
+~
+Jeans
+Jeans are durable trousers made from denim fabric, popular for casual wear and work clothing.
+~
+Sweater
+A sweater is a knitted garment worn over the upper body to provide warmth in cool weather.
+~
+Bottled Milk
+Bottled milk is fresh or processed milk packaged in glass bottles for convenient storage and consumption.
+~
+Cola
+Cola is a carbonated soft drink flavored with vanilla, cinnamon, citrus oils, and other flavorings.
+~
+Grape Juice
+Grape juice is a sweet beverage made by pressing and filtering fresh grapes.
+~
+Body Lotion
+Body lotion is a moisturizing cream applied to the skin to keep it soft and hydrated.
+~
+Shampoo
+Shampoo is a liquid cleanser used to wash hair and scalp, removing dirt and oils.
+~
+Soap
+Soap is a cleaning product made from fats or oils combined with an alkali, used to wash skin or objects.
+~
+Toothpaste
+Toothpaste is a gel or paste used with a toothbrush to clean and maintain teeth.
+~
+Chocolate Cake
+Chocolate cake is a sweet dessert made with cocoa or melted chocolate for a rich flavor.
+~
+Strawberry Cake
+Strawberry cake is a soft, sweet dessert flavored with fresh strawberries or strawberry syrup.
+~
+Caffè Americano
+Caffè Americano is a coffee drink made by diluting espresso with hot water for a milder taste.
+~
+Lemon Tart
+A lemon tart is a pastry dessert with a crisp crust and a tangy lemon-flavored filling.
+~
+Latte
+A latte is a coffee drink made with espresso and steamed milk for a smooth, creamy taste.
+~
+Cappuccino
+A cappuccino is an espresso-based coffee topped with equal parts steamed milk and milk foam.
+~
+Camera Phone
+A camera phone is a mobile phone equipped with a built-in camera for taking photos and videos.
+~
+Mobile Phone
+A mobile phone is a portable device used for voice calls, messaging, and other wireless communication.
+~
+Desktop Computer
+A desktop computer is a personal computer designed for regular use at a desk or workstation.
+~
+Notebook Computer
+A notebook computer is a compact, portable computer suitable for work and travel.
+~
+Printer
+A printer is a device that produces physical copies of digital documents or images.
+~
+Eye Shadow
+Eye shadow is a cosmetic applied to the eyelids to add color and highlight the eyes.
+~
+Hair Color
+Hair color is a dye used to change or enhance the natural color of hair.
+~
+Lipstick
+Lipstick is a cosmetic applied to the lips to add color and texture.
+~
+Perfume
+Perfume is a fragrant liquid worn on the body to provide a pleasant scent.
+~
+Cold Pills
+Cold pills are over-the-counter medicine taken to relieve symptoms of the common cold.
+~
+Cough Syrup
+Cough syrup is a liquid medication used to soothe or suppress coughing.
+~
+Headache Pills
+Headache pills are medication taken to relieve pain or discomfort caused by headaches.
+~
+Camcorder
+A camcorder is a portable electronic device used to record video and audio.
+~
+Hi-fi System
+A hi-fi system is high-fidelity audio equipment designed to reproduce sound with great clarity.
+~
+Portable Media Player
+A portable media player is a handheld device for playing music, videos, and other digital media.
+~
+Television
+A television is an electronic device that receives and displays visual and audio broadcasts.
+~
+Hamburger
+A hamburger is a sandwich consisting of a cooked ground meat patty placed inside a sliced bread bun.
+~
+French Fries
+French fries are thin strips of deep-fried potato, often served as a side dish or snack.
+~
+Fried Chicken
+Fried chicken is poultry coated in seasoned batter and deep-fried until crispy.
+~
+Bread
+Bread is a staple food made by baking dough from flour, water, and yeast.
+~
+Canned Corn
+Canned corn is sweet corn preserved in a sealed can for long-term storage.
+~
+Canned Soup
+Canned soup is pre-cooked chicken soup packaged in a can for quick and easy preparation.
+~
+Corn Flakes
+Corn flakes are crisp, toasted cereal flakes made from milled corn with added sugar.
+~
+Canned Olive
+Canned olives are preserved olives packaged in brine or oil inside a sealed can.
+~
+Parma Ham
+Parma ham is a dry-cured Italian ham known for its delicate flavor and thin slices.
+~
+Burger Patty
+A burger patty is a round portion of ground meat shaped for cooking in a sandwich or burger.
+~
+Sandals
+Sandals are open-toed footwear with straps securing the sole to the foot.
+~
+Shoes
+Shoes are durable coverings for the feet, designed for comfort and protection.
+~
+Socks
+Socks are close-fitting garments worn on the feet for warmth, comfort, or hygiene.
+~
+Sport Shoes
+Sport shoes are footwear designed for physical activities, offering support and flexibility.
+~
+Bed
+A bed is a piece of furniture used for sleeping or resting.
+~
+Chair
+A chair is a piece of furniture designed for sitting, with a backrest and four legs.
+~
+Sofa
+A sofa is a padded seating piece designed to accommodate multiple people.
+~
+Air Conditioner
+An air conditioner is an appliance used to cool and dehumidify indoor air.
+~
+Refrigerator
+A refrigerator is an appliance used to keep food and drinks cold and fresh. Refrigerators may often contain freezer units inside them.
+~
+Washing Machine
+A washing machine is a household appliance used to clean laundry automatically.
+~
+Coffee Machine
+A coffee machine is a device that brews coffee by passing hot water through ground coffee beans.
+~
+Detergent
+Detergent is a cleaning agent used to remove dirt, grease, and stains from surfaces or fabrics.
+~
+Tissues
+Tissues are soft, disposable paper sheets used for wiping or cleaning.
+~
+Toilet Cleaner
+Toilet cleaner is a chemical solution used to disinfect and remove stains from toilet bowls.
+~
+Washing Powder
+Washing powder is a powdered detergent used in washing machines to clean clothes.
+~
+Silver Necklace
+A silver necklace is a piece of jewelry worn around the neck, made from silver.
+~
+Gold Ring
+A gold ring is a circular band of gold worn on the finger as jewelry.
+~
+Bracelet
+A bracelet is a decorative band or chain worn around the wrist made from a combination of gold and silver.
+~
+Leather Bag
+A leather bag is a container made from tanned animal hide, used for carrying items.
+~
+Leather Belt
+A leather belt is a strip of tanned hide worn around the waist to secure clothing.
+~
+Leather Briefcase
+A leather briefcase is a sturdy, professional bag made from leather, used for carrying documents.
+~
+Leather Wallet
+A leather wallet is a small folding case made of leather for holding money and cards.
+~
+Camera
+A camera is a device used to capture photographs and videos.
+~
+Compact Camera
+A compact camera is a small, portable camera designed for easy, everyday photography.
+~
+Digital Camera
+A digital camera is an electronic device that captures and stores photographs digitally.
+~
+Chicken Pizza
+Chicken pizza is a baked flatbread topped with tomato sauce and seasoned chicken pieces.
+~
+Parma Pizza
+Parma pizza is a baked flatbread topped with tomato sauce and Parma ham.
+~
+Beef Pizza
+Beef pizza is a baked flatbread topped with tomato sauce and seasoned beef.
+~
+Citric Acid
+Citric acid is a natural acid found in citrus fruits such as Lemons, used as a flavoring, preservative, and cleaning agent.
+~
+Car Body
+A car body is the main outer shell of a vehicle, providing structure and housing its components. This is a semi product required to build a car.
+~
+CCD
+A CCD (charge-coupled device) is an image sensor used in cameras to capture light and convert it into digital data.
+~
+Coconut Oil
+Coconut oil is an edible oil extracted from the meat of coconuts, used in cooking, cosmetics, and skincare.
+~
+Corn Syrup
+Corn syrup is a sweet syrup made from cornstarch, commonly used in food production.
+~
+CPU
+A CPU (Central Processing Unit) is the primary chip in a computer that performs calculations and runs programs.
+~
+Dyestuff
+Dyestuff is a substance used to add color to fabrics, materials, or products.
+~
+Electronic Components
+Electronic components are individual parts such as resistors, capacitors, and chips used to build electronic devices.
+~
+Engine
+An engine is a machine that converts fuel into mechanical power to operate vehicles or equipment.
+~
+Flour
+Flour is a powder made by grinding grains commonly used in baking and cooking.
+~
+Glass
+Glass is a hard, transparent material made from sand, soda, and lime, used in windows, containers, screens and many other applications.
+~
+Linen
+Linen is a strong textile made from the fibers of the flax plant, valued for its coolness and durability.
+~
+Paper
+Paper is a thin material made from plant fibers, used for writing, printing, and packaging.
+~
+Plastic
+Plastic is a lightweight, moldable material made from synthetic polymers, used in countless products.
+~
+Polyester
+Polyester is a synthetic fiber made from petroleum, commonly used in fabrics and textiles.
+~
+Silicon
+Silicon is a chemical element widely used in electronics and computer chips.
+~
+Steel
+Steel is a strong alloy of iron and carbon, used in construction, manufacturing, and tools.
+~
+Textiles
+Textiles are materials made by weaving, knitting, or felting cotton fibers into fabric.
+~
+Wheat Germ Oil
+Wheat germ oil is a nutrient-rich oil extracted from the germ of the wheat kernel, used in cooking and cosmetics.
+~
+Wheel & Tire
+A wheel and tire are a circular rim and rubber covering that enable vehicles to roll and grip the road.
+~
+Optical Disk
+An optical disk is a flat, round storage medium that uses lasers to read and write data. It may come in many different types such as CDs, DVDs, CD-ROMs, etc
+~
+Cereal Bar
+A cereal bar is a compact snack made from compressed grains, often mixed with sweeteners or dried fruit.
+~
+Chocolate Bar
+A chocolate bar is a solid block of chocolate, sometimes containing nuts, fruit, or other fillings.
+~
+Cookies
+Cookies are small, sweet baked treats made from dough, often containing chocolate chips, nuts, or spices.
+~
+Chewing Gum
+Chewing gum is a flavored, chewable substance made from gum base and sweeteners.
+~
+Ice Cream
+Ice cream is a frozen dessert made from dairy products, sugar, and flavorings.
+~
+Yogurt
+Yogurt is a creamy dairy product made by fermenting milk with bacterial cultures.
+~
+Back Pack
+A backpack is a bag carried on the back with two shoulder straps, used for transporting items.
+~
+Golf Clubs
+Golf clubs are long-handled sporting tools used to hit a golf ball during the game of golf.
+~
+In-line Skates
+In-line skates are roller skates with a single row of wheels arranged in a straight line.
+~
+Bicycle
+A bicycle is a two-wheeled vehicle powered by pedaling.
+~
+Treadmill
+A treadmill is exercise equipment with a moving belt for walking, jogging, or running indoors.
+~
+Cigarettes
+Cigarettes are small rolls of finely cut tobacco wrapped in paper for smoking.
+~
+Cigars
+Cigars are tightly rolled bundles of tobacco leaves for smoking.
+~
+Handheld Game Console
+A handheld game console is a portable electronic device designed for playing video games.
+~
+Toy Racing Car
+A toy racing car is a miniature vehicle designed for play, often modeled after real race cars.
+~
+Stuffed Toy
+A stuffed toy is a soft, fabric figure filled with stuffing material, usually shaped like an animal or character.
+~
+Video Game Console
+A video game console is an electronic device used to play video games on a television or monitor.
+~
+Elegant Watch
+An elegant watch is a timepiece designed with refined materials and styling for formal wear.
+~
+Silver Watch
+A silver watch is a timepiece with a case or band made from silver or silver-colored metal.
+~
+Sports Watch
+A sports watch is a durable, water-resistant timepiece designed for outdoor or athletic use.
+~
+Liquor
+Liquor is a strong alcoholic beverage distilled from fermented grains or other ingredients.
+~
+Caffe Americano
+Caffè Americano is a coffee drink made by diluting espresso with hot water for a milder taste.
+~
+Burger Buns
+Burger buns are soft, round bread rolls often used to hold hamburger patties.
+~
+Ketchup
+Ketchup is a thick tomato-based sauce flavored with corn syrup.
+~
+Cauldron
+A cauldron is a large metal pot used for cooking over an open fire or for the preparation of magical potions.
+~
+Margherita Pizza
+Margherita pizza is a baked flatbread topped with tomato sauce and mozzarella cheese.
+~
+Donuts
+Donuts are sweet, fried pastries, often ring-shaped and coated with sugar.
+~
+Electro-Mana Van Body
+An Electro-Mana van body is the main outer shell of the Electro-Mana Van, providing the enchanted structure for the Van. This is a semi product required to build an EM Van.
+~
+EM Truck Body
+An Electro-Mana truck body is the main outer shell of the Electro-Mana Truck, providing the enchanted structure for the Truck. This is a semi product required to build EM Truck.
+~
+Pickup Truck Body
+A pickup truck body is the main outer shell of the Pickup Truck vehicle, providing structure and housing its components. This is a semi product required to build a Pickup Truck.
+~
+Van Body
+A van body is the main outer shell of the Van, providing structure and housing its components. This is a semi product required to build a Van.
+~
+Enchanted Dyestuff
+When Oil and Timber are combined with Blue Mana it can be used to create Enchanted Dystuff, which is used primarily to create magical clothing.
+~
+Magic Handheld Game
+A Magic Handheld Game is a handheld electro-mana device used to play video games. This can only be researched after the year 2005.
+~
+Adventure Game
+Computer games themed around the Adventure genre.
+~
+Mathematics Software
+Computer software created for the purpose of allowing advanced mathematical operations such as managing very large numbers, statistical processing, solvers, proof assistance, etc.
+~
+Puzzle Game
+Computer games themed around the Puzzle genre.
+~
+Racing Game
+Computer games themed around the Racing genre.
+~
+Roleplaying Game
+Computer games themed around the Roleplaying genre.
+~
+Shooter Game
+Computer games themed around the Shooter genre.
+~
+Simulation Game
+Computer games themed around the Simulation genre.
+~
+Spell Maker
+This is Computer Software that helps craft new magic spells or combines existing ones in a sequence.
+~
+Spell Verifier
+This is Computer Software that helps to verify the veracity and effects of a magical spell.
+~
+Spellcaster Software
+This is Computer Software that automates the casting of magic spells.
+~
+Strategy Game
+Computer games themed around the Strategy genre.
+~
+Sports Game
+Computer games themed around the Sports genre.
+~
+3D Modeling Software
+3D modeling software is a computer program used to create and manipulate three-dimensional digital objects.
+~
+Computer OS
+A computer operating system is software that manages hardware resources and provides services for applications.
+~
+Animation Software
+Animation software is used to create moving images by sequencing drawings, models, or computer-generated graphics.
+~
+Antivirus
+Antivirus is software designed to detect, prevent, and remove malicious programs from a computer.
+~
+Backup Software
+Backup software is used to create copies of data for recovery in case of loss or damage.
+~
+CAD Software
+CAD (computer-aided design) software is used to design and draft precise technical drawings and models.
+~
+Database Software
+Database software is used to create, manage, and query structured collections of data.
+~
+Diagnostic Software
+Diagnostic software is used to test, analyze, and troubleshoot computer hardware or software issues.
+~
+Encryption Software
+Encryption software is used to encode data so that only authorized users can access it.
+~
+File Compressor
+A file compressor is a program used to reduce the size of files for storage or transfer.
+~
+Illustration Software
+Illustration software is used to create and edit digital artwork and vector graphics.
+~
+Internet Security
+Internet security software protects computers from online threats such as viruses, phishing, and hacking attempts.
+~
+Music Composer
+Music composer software allows users to create, arrange, and edit musical compositions digitally.
+~
+Photo Editor
+A photo editor is software used to modify and enhance digital images.
+~
+Presentation Software
+Presentation software is used to create and display visual slideshows for meetings, classes, or events.
+~
+Sound Editor
+A sound editor is software used to record, edit, and manipulate audio files.
+~
+Spreadsheet Software
+Spreadsheet software is used to organize, calculate, and analyze data in a table format.
+~
+Video Editor
+A video editor is software used to cut, arrange, and enhance video clips.
+~
+Video Player
+A video player is software used to play digital video files.
+~
+Word Processor
+A word processor is software used to create, edit, and format text documents.

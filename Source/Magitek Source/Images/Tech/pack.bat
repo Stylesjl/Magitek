@@ -1,0 +1,1 @@
+..\..\libresxl *.PNG TECH.RES 
